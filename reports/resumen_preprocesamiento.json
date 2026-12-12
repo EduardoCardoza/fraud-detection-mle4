@@ -1,0 +1,47 @@
+{
+  "filas_csv_original": 6362620,
+  "tipos_conservados": [
+    "TRANSFER",
+    "CASH_OUT"
+  ],
+  "fraudes_por_tipo": {
+    "CASH_IN": 0,
+    "CASH_OUT": 4116,
+    "DEBIT": 0,
+    "PAYMENT": 0,
+    "TRANSFER": 4097
+  },
+  "fraudes_detectados_por_regla_isFlaggedFraud": 16,
+  "prefijos_nameDest_en_tipos_con_fraude": {
+    "C": 2770409
+  },
+  "features": [
+    "amount",
+    "oldbalanceOrg",
+    "newbalanceOrig",
+    "oldbalanceDest",
+    "newbalanceDest",
+    "errorBalanceOrig",
+    "errorBalanceDest",
+    "ratio_monto_saldo",
+    "origenVacio",
+    "destinoVacio",
+    "es_transfer"
+  ],
+  "split": [
+    {
+      "conjunto": "Referencia (entrenamiento)",
+      "steps": "1-400",
+      "filas": 2529536,
+      "fraudes": 4477,
+      "prevalencia_%": 0.177
+    },
+    {
+      "conjunto": "Producción",
+      "steps": "401-743",
+      "filas": 240873,
+      "fraudes": 3736,
+      "prevalencia_%": 1.551
+    }
+  ]
+}
