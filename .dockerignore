@@ -1,0 +1,17 @@
+# Archivos que NO entran a la imagen Docker (la hacen más ligera y segura)
+.git
+.github
+.env
+data/
+notebooks/
+reports/
+monitoring/
+scripts/
+tests/
+docs/
+mlruns/
+**/__pycache__
+*.pyc
+.ipynb_checkpoints
+.pytest_cache
+.vscode

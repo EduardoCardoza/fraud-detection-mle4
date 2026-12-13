@@ -1,0 +1,17 @@
+{
+  "entorno": "local",
+  "url": "http://localhost:8000",
+  "transacciones_enviadas": 2000,
+  "respuestas_ok": 2000,
+  "errores": 0,
+  "fraudes_reales_en_muestra": 37,
+  "fraudes_detectados": 36,
+  "auprc": 0.9947121034077555,
+  "precision": 1.0,
+  "recall": 0.972972972972973,
+  "f1": 0.9863013698630136,
+  "latencia_p50_ms": 26.52279999892926,
+  "latencia_p95_ms": 58.95976500323739,
+  "throughput_peticiones_por_segundo": 30.980021312646898,
+  "steps_cubiertos": "401-742"
+}

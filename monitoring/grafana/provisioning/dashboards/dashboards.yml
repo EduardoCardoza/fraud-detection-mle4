@@ -1,0 +1,8 @@
+# Le dice a Grafana que cargue los dashboards JSON de esta carpeta del contenedor
+apiVersion: 1
+providers:
+  - name: fraude
+    type: file
+    disableDeletion: false
+    options:
+      path: /var/lib/grafana/dashboards

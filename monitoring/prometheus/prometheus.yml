@@ -1,0 +1,17 @@
+# Configuración de Prometheus: qué servicios "raspar" (scrape) y cada cuánto
+global:
+  scrape_interval: 5s          # lee las métricas cada 5 segundos
+
+scrape_configs:
+  # La API corriendo en docker-compose ("api" es el nombre del servicio, Docker lo resuelve como dirección)
+  - job_name: fraud-api-local
+    metrics_path: /metrics
+    static_configs:
+      - targets: ["api:8000"]
+
+  # La API desplegada en Render (se activa en la Parte 4, cuando ya tengas la URL)
+  # - job_name: fraud-api-render
+  #   scheme: https
+  #   metrics_path: /metrics
+  #   static_configs:
+  #     - targets: ["TU-SERVICIO.onrender.com"]
