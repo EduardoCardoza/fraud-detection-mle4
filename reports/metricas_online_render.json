@@ -1,0 +1,17 @@
+{
+  "entorno": "render",
+  "url": "https://fraud-detection-mle4.onrender.com",
+  "transacciones_enviadas": 300,
+  "respuestas_ok": 300,
+  "errores": 0,
+  "fraudes_reales_en_muestra": 5,
+  "fraudes_detectados": 5,
+  "auprc": 1.0,
+  "precision": 1.0,
+  "recall": 1.0,
+  "f1": 1.0,
+  "latencia_p50_ms": 280.60235000157263,
+  "latencia_p95_ms": 411.15129000027133,
+  "throughput_peticiones_por_segundo": 3.371801504877592,
+  "steps_cubiertos": "401-742"
+}
