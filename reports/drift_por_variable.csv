@@ -1,0 +1,12 @@
+variable,metodo,puntaje_drift,umbral
+errorBalanceOrig,Wasserstein distance (normed),0.1141493329525805,0.1
+oldbalanceOrg,Wasserstein distance (normed),0.09929559931546578,0.1
+amount,Wasserstein distance (normed),0.09807381481238361,0.1
+ratio_monto_saldo,Wasserstein distance (normed),0.08117617060409922,0.1
+errorBalanceDest,Wasserstein distance (normed),0.0646291072534309,0.1
+newbalanceDest,Wasserstein distance (normed),0.061373674236859535,0.1
+oldbalanceDest,Wasserstein distance (normed),0.036613315998486246,0.1
+origenVacio,Jensen-Shannon distance,0.035359180929282724,0.1
+newbalanceOrig,Wasserstein distance (normed),0.020372115014966653,0.1
+destinoVacio,Jensen-Shannon distance,0.02008554828445756,0.1
+es_transfer,Jensen-Shannon distance,0.015428189590209042,0.1
