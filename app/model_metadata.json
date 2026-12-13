@@ -1,0 +1,58 @@
+{
+  "nombre_modelo": "fraude-paysim-mle4",
+  "version_registry": 1,
+  "alias": "produccion",
+  "run_id": "48f4e285fba6462d8227711078472cfc",
+  "algoritmo": "lgbm_params_microGA",
+  "umbral": 0.6916415919989819,
+  "features": [
+    "amount",
+    "oldbalanceOrg",
+    "newbalanceOrig",
+    "oldbalanceDest",
+    "newbalanceDest",
+    "errorBalanceOrig",
+    "errorBalanceDest",
+    "ratio_monto_saldo",
+    "origenVacio",
+    "destinoVacio",
+    "es_transfer"
+  ],
+  "tipos_con_fraude": [
+    "TRANSFER",
+    "CASH_OUT"
+  ],
+  "entrenado_con": "steps 1-300",
+  "validado_con": "steps 301-400",
+  "metricas_validacion": {
+    "auprc": 0.999459,
+    "roc_auc": 0.999998,
+    "precision": 1.0,
+    "recall": 0.999071,
+    "f1": 0.999535,
+    "prevalencia": 0.001437
+  },
+  "rangos_referencia": {
+    "amount": {
+      "p01": 3523.739,
+      "p99": 1901736.2736000025
+    },
+    "oldbalanceOrg": {
+      "p01": 0.0,
+      "p99": 602408.3900000018
+    },
+    "newbalanceOrig": {
+      "p01": 0.0,
+      "p99": 411447.7207000001
+    },
+    "oldbalanceDest": {
+      "p01": 0.0,
+      "p99": 12970782.058400009
+    },
+    "newbalanceDest": {
+      "p01": 5973.059300000001,
+      "p99": 13627384.56510003
+    }
+  },
+  "fecha_entrenamiento": "2026-12-12"
+}

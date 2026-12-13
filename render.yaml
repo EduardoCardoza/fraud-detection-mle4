@@ -1,0 +1,13 @@
+# ── Infraestructura como código (IaC) del despliegue en Render ──
+# Describe el servicio web de la API: Render lo crea a partir de la imagen publicada en Docker Hub.
+# (Se puede crear desde el dashboard de Render o como "Blueprint" leyendo este archivo.)
+services:
+  - type: web                      # servicio web con URL pública
+    name: fraud-detection-mle4     # nombre del servicio (forma parte de la URL .onrender.com)
+    runtime: image                 # se despliega una imagen Docker ya construida
+    image:
+      url: docker.io/educardoza/fraud-api:latest
+    plan: free                     # instancia gratuita: 512 MB de RAM, se duerme tras 15 min sin tráfico
+    region: oregon
+    healthCheckPath: /health       # Render considera "sano" el servicio si /health responde 200
+    autoDeploy: false              # el despliegue lo dispara GitHub Actions con el Deploy Hook
